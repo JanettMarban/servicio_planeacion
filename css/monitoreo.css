@@ -1,0 +1,85 @@
+:root {
+    --azul-sistema: #0d6efd;
+}
+
+.custom-blue {
+    background-color: var(--azul-sistema) !important;
+}
+
+body {
+    background-color: #f4f6f9;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Ticker / Carrusel de Registros */
+.info-ticker {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #dee2e6;
+}
+
+.ticker-label {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.ticker-text {
+    display: inline-block;
+    padding-left: 100%;
+    animation: ticker 15s linear infinite;
+    white-space: nowrap;
+    color: #555;
+    font-weight: 500;
+}
+
+@keyframes ticker {
+    0% { transform: translate(0, 0); }
+    100% { transform: translate(-100%, 0); }
+}
+
+/* Separación y color de botones DataTables */
+.dt-button {
+    background-color: var(--azul-sistema) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 5px !important;
+    margin-right: 10px !important; /* Separación */
+    padding: 5px 15px !important;
+    transition: 0.3s;
+}
+
+.dt-button:hover {
+    background-color: #0b5ed7 !important;
+    filter: brightness(90%);
+}
+
+/* Icono + de Responsive */
+table.dataTable.dtr-inline.collapsed > tbody > tr > td.dtr-control:before {
+    background-color: var(--azul-sistema) !important;
+}
+
+/* Quitar fondo azul y cambiar a color negro para el botón de expansión */
+table.dataTable.dtr-inline.collapsed > tbody > tr > td.dtr-control:before {
+    background-color: black !important; /* Cambia el color de fondo a negro */
+    color: white; /* Opcional: mantiene el símbolo (+) en blanco para mejor contraste */
+    border-radius: 50%; /* Opcional: si quieres que el icono sea redondo */
+}
+
+/* Asegura que el contenedor del buscador sea visible */
+.select2-search--dropdown {
+    display: block !important;
+    padding: 8px !important;
+}
+
+/* Limita la lista a una altura fija para forzar el scroll */
+.select2-container--bootstrap-5 .select2-results__options {
+    max-height: 250px !important; /* Ajusta este valor para ver más o menos filas */
+    overflow-y: auto !important;
+}
+
+/* Evita que el modal de Bootstrap oculte el buscador de Select2 */
+.select2-container {
+    z-index: 2000 !important;
+}

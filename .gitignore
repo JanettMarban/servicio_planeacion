@@ -1,0 +1,6 @@
+conexion/conexion.php
+.env
+*.sql
+*.log
+.DS_Store
+.vscode/

@@ -1,0 +1,46 @@
+/* Estilos específicos para las tablas del reporte 911 */
+body {
+    background-color: #f8f9fa;
+}
+
+.table thead th {
+    background-color: #0d6efd;
+    color: white;
+    font-weight: 600;
+    border: none;
+}
+
+.table-info {
+    background-color: #e2eafc !important;
+}
+
+.report-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+@media (max-width: 992px) {
+    .report-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.info-icon {
+    width: 28px;
+    height: 28px;
+    background-color: #0d6efd;
+    color: white;
+    border-radius: 50%;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.info-icon:hover {
+    background-color: #0b5ed7;
+}

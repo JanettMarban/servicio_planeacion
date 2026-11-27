@@ -1,0 +1,83 @@
+:root {
+    --azul-sistema: #0d6efd;
+}
+
+body {
+    background-color: #f7f9fc;
+}
+
+.custom-blue {
+    background-color: var(--azul-sistema) !important;
+}
+
+.stat-card {
+    border: 0;
+    box-shadow: 0 6px 20px rgba(17, 24, 39, 0.12);
+}
+
+.stat-blue {
+    background: linear-gradient(135deg, #1d4ed8, #2563eb);
+}
+
+.stat-green {
+    background: linear-gradient(135deg, #0f766e, #14b8a6);
+}
+
+.stat-cyan {
+    background: linear-gradient(135deg, #0e7490, #06b6d4);
+}
+
+.stat-red {
+    background: linear-gradient(135deg, #b91c1c, #ef4444);
+}
+
+.stat-yellow {
+    background: linear-gradient(135deg, #f59e0b, #facc15);
+}
+
+.chart-wrap {
+    min-height: 300px;
+    position: relative;
+}
+
+.card-header {
+    font-weight: 600;
+}
+
+.badge-soft-danger {
+    background-color: #dc2626;
+    color: #fff;
+}
+
+.badge-soft-warning {
+    background-color: #d97706;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .display-5 {
+        font-size: 2rem;
+    }
+
+    .chart-wrap {
+        min-height: 260px;
+    }
+}
+
+/* Ajuste para el botón de exportación rápida en las tarjetas */
+.stat-card .btn-light {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    padding: 0.25rem 0.5rem;
+}
+
+.stat-card .btn-light:hover {
+    opacity: 1 !important;
+    transform: scale(1.1);
+}
+
+.btn-link:hover {
+    opacity: 1 !important;
+    transform: scale(1.2);
+    transition: all 0.2s ease;
+}

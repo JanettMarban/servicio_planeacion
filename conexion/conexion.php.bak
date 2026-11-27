@@ -1,0 +1,27 @@
+<?php 
+// conexion/conexion.php
+
+$servername = "127.0.0.1";
+$username   = "Miguelh";
+$password   = "Mh182512*";
+$dbname     = "sie3";
+$port       = "3306";  
+/*
+$servername = "localhost";
+$username   = "root";
+$password   = "";
+$dbname     = "sie3";
+$port       = "3307";
+*/
+// Crear conexión
+$conn = new mysqli($servername, $username, $password, $dbname, $port);
+
+// Verificar conexión
+if ($conn->connect_error) {
+    die("Error de conexión: " . $conn->connect_error);
+}
+
+// Configuraciones globales
+$conn->set_charset("utf8mb4");
+date_default_timezone_set('America/Mexico_City'); 
+?> 
